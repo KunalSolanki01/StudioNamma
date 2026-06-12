@@ -132,7 +132,7 @@ body{
    font-weight: 600;
   }
   .video-second{
-    padding:52.25% 10px 20px 20px;
+    padding:52.25% 20px 20px 20px;
     position: relative;
     border-radius: 20px;
     z-index: 2;
@@ -144,7 +144,7 @@ body{
     width: 100%;
     height: 100%;
     top: 0;
-    left: 20px;
+    left: 0;
   }
   .second-page{
     display: flex;
