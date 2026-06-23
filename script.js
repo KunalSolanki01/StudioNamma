@@ -1,3 +1,5 @@
+const isTouchDevice = () => window.matchMedia('(max-width: 768px)').matches || ('ontouchstart' in window);
+
 let menus = document.querySelector(".menu-p");
 let overlay = document.querySelector(".overlay");
 let video = document.querySelector(".video-container");
@@ -70,6 +72,7 @@ let prevY = 0;
 
 let timeout;
 let topMain = document.querySelector(".top-main")
+if (!isTouchDevice()) {
 topMain.addEventListener("mouseleave",()=>{
     video.style.display = "none"
 })
@@ -106,6 +109,7 @@ topMain.addEventListener("mousemove", (e) => {
         `;
     }, 100);
 });
+}
 // hero.addEventListener("mouseenter", () => {
 //     blueFollower.style.opacity = "0";
 //     blueFollower.style.visibility = "hidden";
@@ -113,13 +117,12 @@ topMain.addEventListener("mousemove", (e) => {
 header.addEventListener("mouseenter",()=>{
     blueFollower.style.opacity = "1"
 })
+if (!isTouchDevice()) {
 document.addEventListener("mousemove",(e)=>{
-    // blueFollower.style.opacity = "1"
-
     blueFollower.style.left = e.clientX + "px";
     blueFollower.style.top = e.clientY + "px";
-
 });
+}
 
 // hero.addEventListener("mouseleave", (e) => {
 //     blueFollower.style.visibility = "visible";

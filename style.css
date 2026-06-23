@@ -706,3 +706,89 @@ body{
     transform: scaleY(2);
     transform-origin: center;
 }
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+    .left { gap: 60px; }
+    .hero { font-size: 70px; line-height: 110px; }
+    .second-page-content p { font-size: 50px; line-height: 60px; }
+    .playground-lower { font-size: 100px; }
+    .text h1 { font-size: 70px; margin-left: -100px; }
+    .head-left h1 { font-size: 6rem; }
+    .footer-next { padding-left: 400px; }
+    .final-Namma-word p { font-size: 280px; }
+    .four-videoes { margin-top: -400px; }
+}
+
+@media (max-width: 768px) {
+    /* header */
+    .header { padding: 0 16px; }
+    .left { gap: 20px; }
+    .right { gap: 8px; justify-content: flex-end; }
+
+    /* hero */
+    .hero { font-size: 48px; line-height: 70px; margin-top: 20px; }
+
+    /* video-second */
+    .video-second { padding: 56.25% 10px 10px 10px; }
+
+    /* second page */
+    .second-page { margin-bottom: 80px; }
+    .second-page-head { margin-top: 60px; margin-bottom: 40px; }
+    .second-page-content p { font-size: 36px; line-height: 46px; word-spacing: 2px; }
+
+    /* playground */
+    .playground-lower { font-size: 60px; height: 50vh; }
+
+    /* portfolio grid */
+    .four-videoes { margin-top: 0; }
+    .img-hover { flex-direction: column; padding: 10px; gap: 10px; }
+    .box { width: 100%; height: auto; aspect-ratio: 1 / 1; }
+
+    /* services */
+    .services { margin-top: 40px; }
+    .services-title { margin-bottom: 40px; }
+    .text-hover { min-height: auto; margin-top: 0 !important; margin-bottom: 0 !important; flex-direction: row; gap: 12px; padding: 12px 0; }
+    .text-video { width: 120px; height: 80px; }
+    .text h1 { font-size: 36px; margin-left: 0; white-space: normal; text-align: left; }
+
+    /* footer logos */
+    .footer-logo { gap: 30px; margin-top: 80px; margin-bottom: 80px; margin-left: 10px; }
+    .f-logo img { max-width: 100px; }
+
+    /* footer heading */
+    .footer-heading { flex-direction: column; gap: 30px; }
+    .head-left h1 { font-size: 3.5rem; }
+    .img-text img { width: 100px; height: 70px; }
+    .head-right { margin-left: 0; max-width: 100%; }
+    .head-right h3 { font-size: 1rem; margin-right: 0; }
+
+    /* footer videos */
+    .footer-video { grid-template-columns: repeat(3, 1fr); margin-bottom: 0; }
+
+    /* footer text */
+    .footer-text { flex-direction: column; align-items: flex-start; margin-top: 60px; gap: 40px; }
+    .f-right { margin-right: 20px; margin-top: 0; margin-bottom: 40px; }
+
+    /* fixed footer */
+    .footer-next { padding-left: 0; padding-right: 0; }
+    .fixed-footer { flex-direction: column; align-items: flex-start; gap: 4px; bottom: 10px; }
+
+    /* final word */
+    .final-Namma-word p { font-size: 20vw; }
+
+    /* hide desktop-only elements on touch */
+    .blue-follower { display: none !important; }
+    .video-container { display: none !important; }
+}
+
+@media (max-width: 480px) {
+    .hero { font-size: 36px; line-height: 52px; }
+    .second-page-content p { font-size: 26px; line-height: 34px; }
+    .playground-lower { font-size: 40px; }
+    .head-left h1 { font-size: 2.8rem; }
+    .footer-video { grid-template-columns: repeat(2, 1fr); }
+    .f-logo img { max-width: 70px; }
+    .footer-logo { gap: 16px; }
+    .text h1 { font-size: 26px; }
+}
